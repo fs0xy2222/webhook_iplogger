@@ -4,7 +4,7 @@ import os
 import time
 import socket
 
-DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1579811128396226620/U025XXCwgCYQ0iCvDHARw6RCcXpyPydYqelQswXVbDLQ8mMuqgMSKQoPlK-FBNVOzpKD" 
+DISCORD_WEBHOOK_URL = "your_webhook_url_here" 
 PHOTO_COUNT = 1
 SESSION_ID = socket.gethostname()
 
